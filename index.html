@@ -4,19 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>AppFlow - Mobile App Landing Page</title>
-
   <link rel="stylesheet" href="style.css" />
-
 </head>
 <body>
 
+<!-- HEADER -->
 <div class="header">
-
   <a href="#" class="logo">
     <div class="logo-icon">⚡</div>
     <div class="logo-text">App<span>Flow</span></div>
   </a>
-
   <nav class="navbar">
     <a href="#home">Home</a>
     <a href="#features">Features</a>
@@ -24,29 +21,48 @@
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
-
   <div class="header-btn">
     <a href="#download">Download App</a>
   </div>
-
 </div>
 
+<!-- BANNER -->
 <div class="banner" id="home">
-  <div class="banner-tag">🚀 Now Available on iOS & Android</div>
-  <h1>The Smarter Way to <span>Manage Your Life</span></h1>
-  <p>AppFlow brings all your tasks, notes, and goals into one beautiful app. Stay focused. Stay productive.</p>
-  <div class="banner-btns">
-    <a href="#" class="btn-primary">📱 Download Free</a>
-    <a href="#" class="btn-outline">▶ Watch Demo</a>
+
+  <!-- ANIMATED FLOATING PHONES (background decoration) -->
+  <div class="floating-phone phone-1"></div>
+  <div class="floating-phone phone-2"></div>
+  <div class="floating-phone phone-3"></div>
+  <div class="floating-phone phone-4"></div>
+  <div class="floating-phone phone-5"></div>
+
+  <!-- LEFT SIDE -->
+  <div class="banner-left">
+    <div class="banner-tag">🚀 Now Available on iOS & Android</div>
+    <h1>The Smarter Way to <span>Manage Your Life</span></h1>
+    <p>AppFlow brings all your tasks, notes, and goals into one beautiful app. Stay focused. Stay productive.</p>
+    <div class="banner-btns">
+      <a href="#" class="btn-primary">📱 Download Free</a>
+      <a href="#" class="btn-outline">▶ Watch Demo</a>
+    </div>
   </div>
-  <span class="banner-icon">📱</span>
+
+  <!-- RIGHT SIDE - IMAGE -->
+  <div class="banner-right">
+    <img
+      src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600"
+      alt="Person Using Mobile App"
+      class="banner-img"
+    />
+  </div>
+
 </div>
 
+<!-- FEATURES SECTION -->
 <div class="container" id="features">
   <h2 class="section-title">Why Choose <span>AppFlow?</span></h2>
   <p class="section-sub">Powerful features built for modern users</p>
 
-  <!-- 6 CARDS -->
   <div class="cards-grid">
 
     <div class="card">
@@ -88,6 +104,7 @@
   </div>
 </div>
 
+<!-- FOOTER -->
 <div class="footer">
   <h3>⚡ App<span>Flow</span></h3>
   <p>The smarter way to manage your life</p>
